@@ -1,0 +1,1093 @@
+{
+  "start": "2026-12-07T04:20:59.819Z",
+  "end": "2026-12-07T05:27:15.945Z",
+  "durationMin": 60,
+  "users": 36,
+  "groups": 12,
+  "rounds": [
+    {
+      "group": 1,
+      "config": {
+        "rounds": 1,
+        "baseMode": 2,
+        "baseScore": 3,
+        "cap": 48,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "441589",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:27:20.448Z"
+    },
+    {
+      "group": 0,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.930Z",
+      "roomId": "922572",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:27:21.939Z"
+    },
+    {
+      "group": 8,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:26:20.933Z",
+      "roomId": "391665",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:27:24.519Z"
+    },
+    {
+      "group": 3,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 2,
+        "cap": 96,
+        "qiaLuan": 4,
+        "selfDraw": false,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "693766",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:27:59.048Z"
+    },
+    {
+      "group": 9,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 5,
+        "cap": 256,
+        "qiaLuan": 4,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          4,
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:26:20.933Z",
+      "roomId": "103927",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:28:22.338Z"
+    },
+    {
+      "group": 2,
+      "config": {
+        "rounds": 2,
+        "baseMode": 1,
+        "baseScore": 5,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "667588",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:28:28.053Z"
+    },
+    {
+      "group": 6,
+      "config": {
+        "rounds": 3,
+        "baseMode": 1,
+        "baseScore": 7,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "398484",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:29:07.401Z"
+    },
+    {
+      "group": 11,
+      "config": {
+        "rounds": 3,
+        "baseMode": 2,
+        "baseScore": 6,
+        "cap": 48,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.934Z",
+      "roomId": "442288",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:29:28.623Z"
+    },
+    {
+      "group": 5,
+      "config": {
+        "rounds": 4,
+        "baseMode": 2,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "982926",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:29:47.909Z"
+    },
+    {
+      "group": 4,
+      "config": {
+        "rounds": 4,
+        "baseMode": 1,
+        "baseScore": 6,
+        "cap": 256,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.931Z",
+      "roomId": "367190",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:30:40.047Z"
+    },
+    {
+      "group": 7,
+      "config": {
+        "rounds": 6,
+        "baseMode": 1,
+        "baseScore": 3,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.932Z",
+      "roomId": "879744",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:32:17.458Z"
+    },
+    {
+      "group": 10,
+      "config": {
+        "rounds": 8,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:26:20.934Z",
+      "roomId": "373714",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:33:37.587Z"
+    },
+    {
+      "group": 7,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:33:39.591Z",
+      "roomId": "458288",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:34:17.697Z"
+    },
+    {
+      "group": 11,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.592Z",
+      "roomId": "647797",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:34:32.435Z"
+    },
+    {
+      "group": 0,
+      "config": {
+        "rounds": 1,
+        "baseMode": 2,
+        "baseScore": 3,
+        "cap": 48,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.589Z",
+      "roomId": "775304",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:34:35.979Z"
+    },
+    {
+      "group": 8,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 5,
+        "cap": 256,
+        "qiaLuan": 4,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          4,
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:33:39.592Z",
+      "roomId": "413204",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:35:02.006Z"
+    },
+    {
+      "group": 2,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 2,
+        "cap": 96,
+        "qiaLuan": 4,
+        "selfDraw": false,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.590Z",
+      "roomId": "504111",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:35:32.779Z"
+    },
+    {
+      "group": 1,
+      "config": {
+        "rounds": 2,
+        "baseMode": 1,
+        "baseScore": 5,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.590Z",
+      "roomId": "208435",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:35:43.455Z"
+    },
+    {
+      "group": 10,
+      "config": {
+        "rounds": 3,
+        "baseMode": 2,
+        "baseScore": 6,
+        "cap": 48,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.592Z",
+      "roomId": "512220",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:35:49.908Z"
+    },
+    {
+      "group": 5,
+      "config": {
+        "rounds": 3,
+        "baseMode": 1,
+        "baseScore": 7,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.591Z",
+      "roomId": "208105",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:36:11.480Z"
+    },
+    {
+      "group": 4,
+      "config": {
+        "rounds": 4,
+        "baseMode": 2,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.590Z",
+      "roomId": "631749",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:36:53.431Z"
+    },
+    {
+      "group": 3,
+      "config": {
+        "rounds": 4,
+        "baseMode": 1,
+        "baseScore": 6,
+        "cap": 256,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.590Z",
+      "roomId": "454970",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:37:58.315Z"
+    },
+    {
+      "group": 6,
+      "config": {
+        "rounds": 6,
+        "baseMode": 1,
+        "baseScore": 3,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.591Z",
+      "roomId": "275413",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:34.357Z"
+    },
+    {
+      "group": 9,
+      "config": {
+        "rounds": 8,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:33:39.592Z",
+      "roomId": "352438",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:34.359Z"
+    },
+    {
+      "group": 1,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 2,
+        "cap": 96,
+        "qiaLuan": 4,
+        "selfDraw": false,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.361Z",
+      "roomId": "132053",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:52.540Z"
+    },
+    {
+      "group": 7,
+      "config": {
+        "rounds": 2,
+        "baseMode": 2,
+        "baseScore": 5,
+        "cap": 256,
+        "qiaLuan": 4,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          4,
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "661209",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:52.700Z"
+    },
+    {
+      "group": 8,
+      "config": {
+        "rounds": 8,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "430644",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:52.715Z"
+    },
+    {
+      "group": 2,
+      "config": {
+        "rounds": 4,
+        "baseMode": 1,
+        "baseScore": 6,
+        "cap": 256,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.361Z",
+      "roomId": "557883",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:53.364Z"
+    },
+    {
+      "group": 0,
+      "config": {
+        "rounds": 2,
+        "baseMode": 1,
+        "baseScore": 5,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.360Z",
+      "roomId": "463884",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:58.301Z"
+    },
+    {
+      "group": 11,
+      "config": {
+        "rounds": 1,
+        "baseMode": 2,
+        "baseScore": 3,
+        "cap": 48,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "402443",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:58.662Z"
+    },
+    {
+      "group": 10,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "796613",
+      "sawPlaying": true,
+      "failed": false,
+      "timedOut": false,
+      "error": "",
+      "endedAt": "2026-12-07T04:38:58.874Z"
+    },
+    {
+      "group": 5,
+      "config": {
+        "rounds": 6,
+        "baseMode": 1,
+        "baseScore": 3,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.361Z",
+      "roomId": "",
+      "sawPlaying": false,
+      "failed": true,
+      "timedOut": false,
+      "error": "page.waitForFunction: Timeout 20000ms exceeded.",
+      "endedAt": "2026-12-07T04:38:59.732Z"
+    },
+    {
+      "group": 4,
+      "config": {
+        "rounds": 3,
+        "baseMode": 1,
+        "baseScore": 7,
+        "cap": 128,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.361Z",
+      "roomId": "",
+      "sawPlaying": false,
+      "failed": true,
+      "timedOut": false,
+      "error": "page.waitForFunction: Timeout 20000ms exceeded.",
+      "endedAt": "2026-12-07T04:38:59.871Z"
+    },
+    {
+      "group": 3,
+      "config": {
+        "rounds": 4,
+        "baseMode": 2,
+        "baseScore": 4,
+        "cap": 280,
+        "qiaLuan": 2,
+        "selfDraw": false,
+        "payAll": true,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.361Z",
+      "roomId": "750065",
+      "sawPlaying": false,
+      "failed": true,
+      "timedOut": true,
+      "error": "房间开局前消失",
+      "endedAt": "2026-12-07T04:54:59.913Z"
+    },
+    {
+      "group": 6,
+      "config": {
+        "rounds": 1,
+        "baseMode": 1,
+        "baseScore": 4,
+        "cap": 96,
+        "qiaLuan": 1,
+        "selfDraw": true,
+        "payAll": true,
+        "specials": [
+          13
+        ]
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "",
+      "sawPlaying": false,
+      "failed": true,
+      "timedOut": false,
+      "error": "page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#btn-create')\n    - locator resolved to <button id=\"btn-create\" class=\"btn primary wide\">创建房间</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"card upper small card-static\">…</div> from <div id=\"modal-root\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"card upper small card-static\">…</div> from <div id=\"modal-root\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"card upper small card-static\">…</div> from <div id=\"modal-root\">…</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+      "endedAt": "2026-12-07T05:24:46.700Z"
+    },
+    {
+      "group": 9,
+      "config": {
+        "rounds": 3,
+        "baseMode": 2,
+        "baseScore": 6,
+        "cap": 48,
+        "qiaLuan": 3,
+        "selfDraw": true,
+        "payAll": false,
+        "specials": null
+      },
+      "startedAt": "2026-12-07T04:38:36.362Z",
+      "roomId": "",
+      "sawPlaying": false,
+      "failed": true,
+      "timedOut": false,
+      "error": "压测28 回大厅失败",
+      "endedAt": "2026-12-07T05:27:15.942Z"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    {
+      "time": "2026-12-07T04:21:08.719Z",
+      "tag": "压测11",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:21:31.870Z",
+      "tag": "压测21",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:26:00.492Z",
+      "tag": "压测31",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:55.031Z",
+      "tag": "压测12",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:55.599Z",
+      "tag": "压测13",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:56.348Z",
+      "tag": "压测14",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:56.930Z",
+      "tag": "压测15",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:57.443Z",
+      "tag": "压测16",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:57.923Z",
+      "tag": "压测17",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:58.399Z",
+      "tag": "压测18",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:58.892Z",
+      "tag": "压测19",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:33:59.446Z",
+      "tag": "压测20",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:35:18.615Z",
+      "tag": "压测32",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:35:19.167Z",
+      "tag": "压测33",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:35:19.738Z",
+      "tag": "压测34",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:35:20.300Z",
+      "tag": "压测35",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:35:20.889Z",
+      "tag": "压测36",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "time": "2026-12-07T04:38:38.239Z",
+      "tag": "压测16",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "time": "2026-12-07T04:38:38.456Z",
+      "tag": "压测13",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "time": "2026-12-07T04:38:38.767Z",
+      "tag": "压测11",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "time": "2026-12-07T04:38:39.169Z",
+      "tag": "压测12",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "time": "2026-12-07T05:11:05.190Z",
+      "tag": "压测05",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=YkOp-2gu3BeNX2GNTtrLhM890eVfngUO46kO5PXVOfg' failed: HTTP Authentication failed; no valid credentials available"
+    },
+    {
+      "time": "2026-12-07T05:11:05.875Z",
+      "tag": "压测02",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=njU8LdSLc5e7xBOK5TctpPqSQ8e-0d711Hrd-ROOtnk' failed: HTTP Authentication failed; no valid credentials available"
+    },
+    {
+      "time": "2026-12-07T05:11:05.886Z",
+      "tag": "压测08",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=MFi13LWQeFUKY2mwFL8M8cqVmxYLK7tN4m5P0I1thH0' failed: HTTP Authentication failed; no valid credentials available"
+    },
+    {
+      "time": "2026-12-07T05:11:05.903Z",
+      "tag": "压测23",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=rMx3SwSsDQadjd8kKXhBop8RUl9Ffaw2TTDYFfCur6c' failed: HTTP Authentication failed; no valid credentials available"
+    },
+    {
+      "time": "2026-12-07T05:11:06.737Z",
+      "tag": "压测26",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=O7noJylj2yp-taQHvFJZl0YP1APWEZKilIF7eos1Yf8' failed: HTTP Authentication failed; no valid credentials available"
+    },
+    {
+      "time": "2026-12-07T05:11:07.738Z",
+      "tag": "压测32",
+      "text": "WebSocket connection to 'ws://127.0.0.1:18081/ws?ticket=msO29TC_seR0BgQLUKEIv3I-B0NcHjGHQ4xyrynIWJY' failed: HTTP Authentication failed; no valid credentials available"
+    }
+  ],
+  "samples": [
+    {
+      "time": "2026-12-07T04:25:28.654Z",
+      "online": 0,
+      "rooms": 2,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 2
+    },
+    {
+      "time": "2026-12-07T04:26:28.626Z",
+      "online": 36,
+      "rooms": 14,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:27:28.623Z",
+      "online": 27,
+      "rooms": 11,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:28:28.622Z",
+      "online": 18,
+      "rooms": 8,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:29:28.622Z",
+      "online": 12,
+      "rooms": 6,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:30:28.619Z",
+      "online": 9,
+      "rooms": 5,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:31:28.616Z",
+      "online": 6,
+      "rooms": 4,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:32:28.621Z",
+      "online": 3,
+      "rooms": 3,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:33:28.619Z",
+      "online": 3,
+      "rooms": 3,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 3
+    },
+    {
+      "time": "2026-12-07T04:34:28.616Z",
+      "online": 33,
+      "rooms": 13,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 12
+    },
+    {
+      "time": "2026-12-07T04:35:28.617Z",
+      "online": 24,
+      "rooms": 10,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 17
+    },
+    {
+      "time": "2026-12-07T04:36:28.612Z",
+      "online": 12,
+      "rooms": 6,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 17
+    },
+    {
+      "time": "2026-12-07T04:37:28.610Z",
+      "online": 9,
+      "rooms": 5,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 17
+    },
+    {
+      "time": "2026-12-07T04:38:28.684Z",
+      "online": 6,
+      "rooms": 4,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 17
+    },
+    {
+      "time": "2026-12-07T04:54:56.977Z",
+      "online": 28,
+      "rooms": 12,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 21
+    },
+    {
+      "time": "2026-12-07T05:11:18.070Z",
+      "online": 22,
+      "rooms": 11,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:22:11.785Z",
+      "online": 0,
+      "rooms": 0,
+      "node_count": 0,
+      "reachable": 0,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:23:11.744Z",
+      "online": 17,
+      "rooms": 10,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:24:11.749Z",
+      "online": 17,
+      "rooms": 10,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:25:11.746Z",
+      "online": 15,
+      "rooms": 9,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:26:11.766Z",
+      "online": 15,
+      "rooms": 7,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    },
+    {
+      "time": "2026-12-07T05:27:11.794Z",
+      "online": 15,
+      "rooms": 7,
+      "node_count": 6,
+      "reachable": 6,
+      "pageErrors": 0,
+      "consoleErrors": 27
+    }
+  ],
+  "replays": [],
+  "recovered": 0,
+  "summary": {
+    "rounds": 36,
+    "completed": 31,
+    "failed": 5,
+    "timedOut": 1,
+    "pageErrors": 0,
+    "consoleErrors": 27,
+    "recovered": 0
+  }
+}

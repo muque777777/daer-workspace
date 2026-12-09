@@ -1,0 +1,12 @@
+# 两个代码仓库各自维护 git，本仓库只跟踪文档、Trae 规则、跨机脚本说明与加密配置
+daer_code/
+web-client/
+
+# 本地临时产物
+.screenshots/
+.trae-html-share-packages/
+.DS_Store
+
+# 密钥只提交密文
+secrets/*
+!secrets/env.enc
