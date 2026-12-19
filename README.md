@@ -19,7 +19,7 @@ git clone git@github.com:muque777777/web-client.git
 ./daer_code/scripts/bootstrap.sh
 ```
 
-`bootstrap.sh` 会解密 `secrets/env.enc`、启动 postgres/redis、编译并拉起全部进程，最后检查 `/api/v1/health` 与网关 `/health`。
+`bootstrap.sh` 会解密 `secrets/env.enc`、启动 mysql/redis、编译并拉起全部进程，最后检查 `/api/v1/health` 与网关 `/health`。
 
 ## 双机日常切换
 
@@ -29,7 +29,7 @@ git clone git@github.com:muque777777/web-client.git
 ./daer_code/scripts/sync.sh arrive   # 到达另一台机器后：拉取并检查环境
 ```
 
-数据库和 Redis 数据不跨机同步，各自保留本地测试数据；需要搬迁时用 `pg_dump`。
+数据库和 Redis 数据不跨机同步，各自保留本地测试数据；需要搬迁时用 `mysqldump`。
 
 ## .env 加密
 
